@@ -1,2 +1,2 @@
 # RepoMind-Ai
-An AI-powered GitHub repository intelligence platform that understands codebases and answers questions with source-code references using RAG.
+RepoMind AI helps developers explore GitHub repositories, understand code structure, search source code, and ask questions about their codebase using Retrieval-Augmented Generation (RAG).
