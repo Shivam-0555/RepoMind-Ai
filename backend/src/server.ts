@@ -3,6 +3,7 @@ import express from "express";
 import cors from "cors";
 import dotenv from "dotenv";
 import githubRoutes from "./routes/github.routes";
+import chatRoutes from "./routes/chat.routes";
 
 dotenv.config();
 
@@ -27,6 +28,7 @@ app.get("/api/health", (_req, res) => {
 });
 
 app.use("/api/github", githubRoutes);
+app.use("/api/chat", chatRoutes);
 
 app.listen(PORT, () => {
   console.log(`RepoMind AI server running on http://localhost:${PORT}`);
