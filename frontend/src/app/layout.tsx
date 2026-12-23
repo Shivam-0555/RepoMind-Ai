@@ -14,9 +14,13 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "RepoMind AI — Understand Your Code",
+  title: "RepoMind AI",
   description:
     "An AI-powered GitHub repository intelligence assistant. Explore, understand, and query your codebase.",
+  icons: {
+    icon: "/repomind-logo.png",
+    apple: "/repomind-logo.png",
+  },
 };
 
 export default function RootLayout({

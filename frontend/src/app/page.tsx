@@ -198,12 +198,14 @@ export default function Home() {
         >
           <div className="flex h-20 items-center justify-between border-b border-white/[0.07] px-6">
             <div className="flex items-center gap-3">
-              <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-violet-600">
-                <Code2 size={21} />
-              </div>
+              <img
+                src="/repomind-logo.png"
+                alt="RepoMind AI"
+                className="h-11 w-11 rounded-xl object-contain"
+              />
               <div>
                 <h1 className="text-lg font-bold tracking-tight">
-                  RepoMind<span className="text-violet-400">.</span>
+                  RepoMind <span className="text-violet-400">AI</span>
                 </h1>
                 <p className="text-[10px] tracking-[0.2em] text-zinc-500">
                   CODE INTELLIGENCE
